@@ -1,0 +1,6 @@
+Validne
+vKE1 [1,1500] predstavnik - 750, ocekivani izlaz: 195
+vKE2  [1500.01, 5000], predstavnik - 3000, ocekivani izlaz: 295
+vKE3 >5000 , predstavnik - 6000, ocekivani izlaz: 0
+Nevalidne:
+x<=0, predstavnik: -100, ocekivani izlaz: greska
